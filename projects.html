@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>builtbyus | أعمالنا</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- شريط التنقل -->
+
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo" dir="ltr">
+                builtby<span>us.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="فتح القائمة"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="skills.html">مهاراتنا</a></li>
+
+                <li>
+                    <a href="projects.html" class="active"
+                       aria-current="page">
+                        أعمالنا
+                    </a>
+                </li>
+
+                <li><a href="contact.html">تواصل معنا</a></li>
+
+            </ul>
+
+            <a href="contact.html" class="nav-button">
+                لنتواصل <span>↖</span>
+            </a>
+
+        </nav>
+    </header>
+
+    <main class="container projects-page">
+
+        <!-- مقدمة الصفحة -->
+
+        <section class="page-intro">
+
+            <span class="eyebrow">
+                <span class="status-dot"></span>
+                03 / أعمالنا
+            </span>
+
+            <h1>
+                من الفكرة
+                <br>
+                <span class="hero-accent">
+                    إلى التجربة.
+                </span>
+            </h1>
+
+            <p>
+                مساحة نشارك فيها مشاريعنا وتجاربنا
+                التقنية، ونستعرض رحلتنا في تحويل
+                المعرفة والأفكار إلى تطبيقات عملية.
+            </p>
+
+        </section>
+
+        <!-- فلاتر المشاريع -->
+
+        <section class="projects-section">
+
+            <div class="projects-toolbar">
+
+                <div class="project-filters"
+                     aria-label="تصفية المشاريع">
+
+                    <button class="filter-btn active"
+                            type="button"
+                            data-filter="all"
+                            aria-pressed="true">
+                        جميع الأعمال
+                    </button>
+
+                    <button class="filter-btn"
+                            type="button"
+                            data-filter="ai"
+                            aria-pressed="false">
+                        الذكاء الاصطناعي
+                    </button>
+
+                    <button class="filter-btn"
+                            type="button"
+                            data-filter="security"
+                            aria-pressed="false">
+                        الأمن السيبراني
+                    </button>
+
+                    <button class="filter-btn"
+                            type="button"
+                            data-filter="ml"
+                            aria-pressed="false">
+                        تعلم الآلة
+                    </button>
+
+                </div>
+
+                <span id="projects-count" aria-live="polite">
+                    3 أعمال
+                </span>
+
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- مشروع درب -->
+
+                <article class="project-card featured-project glass"
+                         data-category="ai"
+                         id="darb">
+
+                    <div class="project-info">
+
+                        <span class="project-featured-label">
+                            01 / فكرة مشروع
+                        </span>
+
+                        <h2>دَرْب</h2>
+
+                        <h3>مساعد تخطيط ذكي</h3>
+
+                        <p>
+                            فكرة تطبيق ذكي يساعد الطلاب
+                            على تنظيم أولوياتهم ومعرفة
+                            المهمة الأنسب لإنجازها الآن،
+                            والتنبؤ بفترات ضغط المهام.
+                        </p>
+
+                        <ul class="skill-tags">
+                            <li>الذكاء الاصطناعي</li>
+                            <li>التخطيط الذكي</li>
+                            <li>هاكاثون</li>
+                        </ul>
+
+                        <a href="about.html#aseel"
+                           class="project-owner">
+                            أسيل مرزوق المهداوي
+                        </a>
+
+                       
+<button class="btn btn-primary project-details-btn"
+        type="button"
+        data-dialog="darb-dialog">
+    تفاصيل المشروع ↖
+</button>
+
+
+                    </div>
+
+                    <div class="project-image darb-image">
+
+                        <img src="media/darb.png"
+                             alt="واجهات تطبيق درب للتخطيط الذكي"
+                             loading="lazy">
+
+                        <div class="media-fallback" hidden>
+                            <h3>دَرْب</h3>
+                            <p>مساعد تخطيط ذكي</p>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- الأمن السيبراني -->
+
+                
+                    <div class="project-info">
+
+                        <span class="project-category">
+                            02 / تجربة توعوية
+                        </span>
+
+                        <h2>التوعية بالأمن السيبراني</h2>
+
+                        <p>
+                            تجربة لنشر الوعي بالمخاطر
+                            الإلكترونية وأهمية حماية
+                            الحسابات الرقمية.
+                        </p>
+
+                        <ul class="skill-tags">
+                            <li>الأمن السيبراني</li>
+                            <li>الوعي الرقمي</li>
+                        </ul>
+
+                        <a href="about.html#fatimah"
+                           class="project-owner">
+                            فاطمة ماطر الحسيني
+                        </a>
+
+                        <button class="btn btn-secondary project-details-btn"
+                                type="button"
+                                data-dialog="cyber-dialog">
+                            تفاصيل التجربة ↖
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- تعلم الآلة -->
+
+                <article class="project-card glass"
+                         data-category="ml">
+
+                   
+
+                    <div class="project-info">
+
+                        <span class="project-category">
+                            03 / تجربة تقنية
+                        </span>
+
+                        <h2>مشروع تعلم الآلة</h2>
+
+                        <p>
+                            تجربة تقنية للتعرف بشكل عملي
+                            على توظيف البيانات وتقنيات
+                            تعلم الآلة في بناء الحلول.
+                        </p>
+
+                        <ul class="skill-tags">
+                            <li>تعلم الآلة</li>
+                            <li>البيانات</li>
+                        </ul>
+
+                        <a href="about.html#leen"
+                           class="project-owner">
+                            لين عبدالرحمن البركاتي
+                        </a>
+
+                        <button class="btn btn-secondary project-details-btn"
+                                type="button"
+                                data-dialog="ml-dialog">
+                            تفاصيل المشروع ↖
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- الفيديو والوسائط -->
+
+       
+
+        <!-- الانتقال للتواصل -->
+
+        <section class="explore-banner glass">
+
+            <div>
+
+                <span class="section-label">
+                    لنتواصل
+                </span>
+
+                <h2>كل فكرة تبدأ بحوار.</h2>
+
+                <p>
+                    يسعدنا مشاركة المعرفة والأفكار التقنية.
+                </p>
+
+            </div>
+
+            <a href="contact.html" class="btn btn-primary">
+                تواصلي معنا ↖
+            </a>
+
+        </section>
+
+    </main>
+
+    
+<!-- نافذة تفاصيل مشروع درب -->
+
+
+<dialog class="project-dialog darb-dialog"
+        id="darb-dialog">
+
+    <button class="dialog-close"
+            type="button"
+            aria-label="إغلاق النافذة">
+        ✕
+    </button>
+
+    <span class="section-label">
+        الذكاء الاصطناعي
+    </span>
+
+    <h2>دَرْب</h2>
+
+    <p>مساعد تخطيط ذكي للطلاب.</p>
+
+   <div class="darb-video">
+
+    <video id="darbVideo"
+           src="./media/daarb.mp4"
+           controls
+           playsinline
+           preload="metadata">
+    </video>
+
+    <p>جولة تفاعلية في تطبيق دَرْب</p>
+
+</div>
+
+    <h3>فكرة المشروع</h3>
+
+    <p>
+        مساعد تخطيط ذكي يحلل مهام الطالب ومواعيده،
+        ويحدد متى سيزداد الضغط وما المهمة
+        الأفضل تنفيذها الآن.
+    </p>
+
+    <h3>أهداف المشروع</h3>
+
+    <ul class="project-objectives">
+        <li>تنظيم أولويات المهام الدراسية.</li>
+        <li>تحديد المهمة الأنسب للإنجاز الآن.</li>
+        <li>التنبؤ بفترات الضغط قبل حدوثها.</li>
+    </ul>
+
+    <p class="dialog-owner">
+        صاحبة المشروع:
+        <strong>أسيل مرزوق المهداوي</strong>
+    </p>
+
+</dialog>
+
+
+    <!-- نافذة الأمن السيبراني -->
+
+    <dialog class="project-dialog" id="cyber-dialog"
+            aria-labelledby="cyber-title">
+
+        <button class="dialog-close"
+                type="button"
+                aria-label="إغلاق النافذة">
+            ✕
+        </button>
+
+        <span class="section-label">
+            تجربة توعوية
+        </span>
+
+        <h2 id="cyber-title">التوعية بالأمن السيبراني</h2>
+
+        <p>
+            تجربة تهدف إلى نشر المعرفة التقنية
+            والتعريف بمخاطر الاختراقات الإلكترونية.
+        </p>
+
+        <h3>محاور التجربة</h3>
+
+        <ul class="project-objectives">
+            <li>التوعية بمخاطر الاختراقات.</li>
+            <li>أهمية حماية الحسابات الشخصية.</li>
+            <li>استخدام كلمات مرور قوية وآمنة.</li>
+            <li>مشاركة المعرفة والوعي التقني.</li>
+        </ul>
+
+        <p class="dialog-owner">
+            صاحبة التجربة:
+            <strong>فاطمة ماطر الحسيني</strong>
+        </p>
+
+    </dialog>
+
+    <!-- نافذة تعلم الآلة -->
+
+    <dialog class="project-dialog" id="ml-dialog"
+            aria-labelledby="ml-title">
+
+        <button class="dialog-close"
+                type="button"
+                aria-label="إغلاق النافذة">
+            ✕
+        </button>
+
+        <span class="section-label">
+            تعلم الآلة
+        </span>
+
+        <h2 id="ml-title">مشروع تعلم الآلة</h2>
+
+        <p>
+            تجربة في تطوير مشروع باستخدام
+            تقنيات Machine Learning.
+        </p>
+
+        <h3>ما أضافته التجربة</h3>
+
+        <ul class="project-objectives">
+            <li>تعزيز الاهتمام بالذكاء الاصطناعي.</li>
+            <li>التعرف على توظيف البيانات عمليًا.</li>
+            <li>استكشاف بناء الحلول التقنية.</li>
+        </ul>
+
+        <p class="dialog-owner">
+            صاحبة التجربة:
+            <strong>لين عبدالرحمن البركاتي</strong>
+        </p>
+
+    </dialog>
+
+    <!-- الفوتر -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo" dir="ltr">
+                    builtby<span>us.</span>
+                </a>
+
+                <p>صُنع بشغف، منّا.</p>
+
+            </div>
+
+            <p class="copyright" dir="ltr">
+                © 2026 builtbyus
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

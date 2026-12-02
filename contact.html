@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>builtbyus | تواصل معنا</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- شريط التنقل -->
+
+    <header class="site-header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo" dir="ltr">
+                builtby<span>us.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="فتح القائمة"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="skills.html">مهاراتنا</a></li>
+                <li><a href="projects.html">أعمالنا</a></li>
+
+                <li>
+                    <a href="contact.html" class="active"
+                       aria-current="page">
+                        تواصل معنا
+                    </a>
+                </li>
+
+            </ul>
+
+            <a href="#contact-form" class="nav-button">
+                لنتواصل <span>↖</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main class="container contact-page">
+
+        <!-- مقدمة الصفحة -->
+
+        <section class="page-intro">
+
+            <span class="eyebrow">
+                <span class="status-dot"></span>
+                04 / تواصل معنا
+            </span>
+
+            <h1>
+                كل فكرة عظيمة،
+                <br>
+                <span class="hero-accent">
+                    تبدأ بحوار.
+                </span>
+            </h1>
+
+            <p>
+                لديك فكرة أو استفسار؟
+                يسعدنا أن نسمع منك،
+                ونشاركك المعرفة والأفكار
+                والتجارب التقنية.
+            </p>
+
+        </section>
+
+        <!-- قسم التواصل -->
+
+        <section class="contact-grid">
+
+            <!-- نموذج التواصل -->
+
+            <div class="contact-form-card glass">
+
+                <span class="section-label">
+                    لنبقَ على تواصل
+                </span>
+
+                <h2>أرسل لنا رسالة.</h2>
+
+                <p class="form-description">
+                    املأ البيانات التالية واكتب رسالتك.
+                </p>
+
+                <form id="contact-form" novalidate>
+
+                    <!-- الاسم -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            الاسم الكامل
+                            <span class="required-mark">*</span>
+                        </label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="اكتب اسمك هنا"
+                               autocomplete="name"
+                               maxlength="100"
+                               aria-describedby="name-error"
+                               required>
+
+                        <small class="field-error"
+                               id="name-error"></small>
+
+                    </div>
+
+                    <!-- البريد الإلكتروني -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            البريد الإلكتروني
+                            <span class="required-mark">*</span>
+                        </label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="example@email.com"
+                               autocomplete="email"
+                               aria-describedby="email-error"
+                               required>
+
+                        <small class="field-error"
+                               id="email-error"></small>
+
+                    </div>
+
+                    <!-- موضوع الرسالة -->
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            موضوع الرسالة
+                        </label>
+
+                        <select id="subject" name="subject">
+
+                            <option value="استفسار عام">
+                                استفسار عام
+                            </option>
+
+                            <option value="اقتراح أو فكرة">
+                                اقتراح أو فكرة
+                            </option>
+
+                            <option value="تعاون تقني">
+                                تعاون تقني
+                            </option>
+
+                            <option value="المشاريع">
+                                المشاريع
+                            </option>
+
+                            <option value="أخرى">
+                                أخرى
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- الرسالة -->
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            رسالتك
+                            <span class="required-mark">*</span>
+                        </label>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="6"
+                                  maxlength="500"
+                                  placeholder="شاركنا أفكارك..."
+                                  aria-describedby="message-error message-count"
+                                  required></textarea>
+
+                        <div class="message-meta">
+
+                            <small class="field-error"
+                                   id="message-error"></small>
+
+                            <small id="message-count">
+                                0 / 500
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                    <!-- زر الإرسال -->
+
+                    <button type="submit"
+                            class="btn btn-primary submit-btn">
+
+                        إرسال الرسالة
+                        <span>↖</span>
+
+                    </button>
+
+                    <p class="form-note">
+                        هذا النموذج تجريبي ضمن المشروع الجامعي،
+                        ولا يرسل رسائل إلى بريد إلكتروني فعلي.
+                    </p>
+
+                    <!-- رسالة حالة النموذج -->
+
+                    <div id="form-status"
+                         class="form-status"
+                         role="status"
+                         aria-live="polite"
+                         hidden>
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- البطاقة الجانبية -->
+
+            <aside class="contact-info-card glass">
+
+                <div>
+
+                    <span class="section-label" dir="ltr">
+                        LET'S CONNECT
+                    </span>
+
+                    <h2>مساحة للحوار.</h2>
+
+                    <p class="contact-info-description">
+                        نؤمن بأهمية مشاركة المعرفة
+                        وتبادل الأفكار والتجارب،
+                        فكل حوار قد يكون بداية لفكرة جديدة.
+                    </p>
+
+                    <ul class="contact-topics">
+
+                        <li>
+
+                            <span class="topic-number">01</span>
+
+                            <div>
+                                <h3>مشاركة الأفكار</h3>
+                                <p>مساحة للأفكار التقنية الجديدة.</p>
+                            </div>
+
+                        </li>
+
+                        <li>
+
+                            <span class="topic-number">02</span>
+
+                            <div>
+                                <h3>التعاون التقني</h3>
+                                <p>التعلم والعمل الجماعي.</p>
+                            </div>
+
+                        </li>
+
+                        <li>
+
+                            <span class="topic-number">03</span>
+
+                            <div>
+                                <h3>تبادل المعرفة</h3>
+                                <p>مشاركة التجارب والاهتمامات.</p>
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- روابط خارجية تعليمية -->
+
+                <div class="contact-links">
+
+                    <h3>منصات تقنية</h3>
+
+                    <p>
+                        منصات لاستكشاف المعرفة
+                        والمجتمعات التقنية.
+                    </p>
+
+                    <a href="https://github.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <span dir="ltr">GitHub</span>
+                        <span>↖</span>
+
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <span dir="ltr">LinkedIn</span>
+                        <span>↖</span>
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+        <!-- قسم Iframe -->
+
+        <section class="iframe-section">
+
+            <div class="section-header">
+
+                <div>
+
+                    <span class="section-label">
+                        تعرّف علينا أكثر
+                    </span>
+
+                    <h2>أقرب إلى الفريق.</h2>
+
+                    <p>
+                        استكشف نبذة عن الفريق
+                        واهتمامات عضواته التقنية.
+                    </p>
+
+                </div>
+
+                <a href="about.html" class="text-link">
+                    فتح صفحة الفريق ↖
+                </a>
+
+            </div>
+
+            <div class="iframe-card glass">
+
+                <div class="iframe-toolbar">
+
+                    <span dir="ltr">builtbyus / about</span>
+
+                    <div class="window-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </div>
+
+                <iframe src="about.html"
+                        title="معاينة الصفحة التعريفية للفريق"
+                        loading="lazy">
+                </iframe>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- الفوتر -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo" dir="ltr">
+                    builtby<span>us.</span>
+                </a>
+
+                <p>صُنع بشغف، منّا.</p>
+
+            </div>
+
+            <p class="copyright" dir="ltr">
+                © 2026 builtbyus
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
